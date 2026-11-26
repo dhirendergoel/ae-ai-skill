@@ -1,0 +1,95 @@
+# Byte-compiled / Python packaging
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments & secrets
+.venv/
+venv/
+ENV/
+env/
+.env
+.env.*
+
+# Test, coverage, and linter caches
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+
+# Large video, audio, and image sequence media (avoid committing binaries)
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.mxf
+*.m4v
+*.flv
+*.wmv
+*.ts
+*.wav
+*.mp3
+*.aac
+*.flac
+*.ogg
+*.m4a
+*.aiff
+*.exr
+*.dpx
+*.tga
+*.tiff
+*.gif
+
+# Adobe After Effects projects, caches, and render outputs
+*.aep
+*.aepx
+*.aep Logs/
+Adobe After Effects Auto-Save/
+Adobe After Effects Disk Cache/
+*.cfa
+*.pek
+*.trf
+renders/
+output/
+outputs/
+tmp/
+temp/
+*_manifest.json
+
+# IDE & OS artifacts
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+desktop.ini
+ehthumbs.db

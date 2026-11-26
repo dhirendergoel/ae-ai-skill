@@ -1,0 +1,27 @@
+# Core numerical, imaging, video, and audio processing stack
+numpy>=1.24.0
+opencv-python>=4.8.0
+pillow>=10.0.0
+scipy>=1.11.0
+librosa>=0.10.0
+pydub>=0.25.1
+moviepy>=1.0.3
+imageio-ffmpeg>=0.4.9
+tqdm>=4.66.0
+PyYAML>=6.0.1
+
+# Python 3.13+ removed stdlib audioop needed by pydub
+audioop-lts>=0.2.1; python_version >= "3.13"
+
+# Testing
+pytest>=7.4.0
+
+# ---------------------------------------------------------------------------
+# Optional ML / Voice Activity Detection (VAD) & Transcription Extras
+# Install separately or via: pip install -e ".[ml]"
+# ---------------------------------------------------------------------------
+# torch>=2.1.0
+# torchaudio>=2.1.0
+# silero-vad>=5.1
+# webrtcvad-wheels>=2.0.14
+# openai-whisper>=20231117
